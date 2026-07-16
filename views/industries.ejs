@@ -1,0 +1,32 @@
+<%- include('partials/page-hero', { eyebrow: 'Industries We Serve', title: 'Real Estate Expertise Built for Your Category', subtitle: 'We understand the specific site requirements of 20+ business categories, from quick-service restaurants to national banking chains.' }) %>
+
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% industries.forEach(function(ind){ %>
+      <div id="<%= ind.id %>" class="scroll-mt-28 industry-card" data-reveal>
+        <div class="relative aspect-[16/9] overflow-hidden rounded-t-2xl bg-primary/5">
+          <img src="<%= ind.image %>" alt="<%= ind.name %>" loading="lazy" class="h-full w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent"></div>
+          <div class="absolute bottom-3 left-4 flex items-center gap-2 text-white">
+            <i data-lucide="<%= ind.icon %>" class="w-5 h-5 text-accent"></i>
+            <span class="font-heading font-bold"><%= ind.name %></span>
+          </div>
+        </div>
+        <div class="p-5">
+          <p class="text-sm text-slate-600 leading-relaxed"><%= ind.description %></p>
+          <p class="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-400">Typical Requirements</p>
+          <ul class="mt-2 flex flex-wrap gap-1.5">
+            <% ind.requirements.forEach(function(r){ %>
+            <li class="req-chip"><%= r %></li>
+            <% }) %>
+          </ul>
+          <a href="/contact?service=<%= encodeURIComponent(ind.name) %>" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:gap-2.5 transition-all">Enquire for <%= ind.name %> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/cta-banner') %>

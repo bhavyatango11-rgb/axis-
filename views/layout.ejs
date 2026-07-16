@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('partials/head') %>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<%- include('partials/loading-screen') %>
+<%- include('partials/navbar') %>
+
+<main id="main-content">
+<%- body %>
+</main>
+
+<%- include('partials/footer') %>
+<div id="toast-container" class="fixed bottom-6 left-6 z-[70] flex flex-col gap-2" aria-live="polite"></div>
+<%- include('partials/scripts') %>
+</body>
+</html>

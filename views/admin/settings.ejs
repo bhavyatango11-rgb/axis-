@@ -1,0 +1,36 @@
+<div class="max-w-2xl">
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-7">
+    <h2 class="font-heading font-bold text-slate-900">Homepage Statistics</h2>
+    <p class="mt-1 text-sm text-slate-500">These numbers power the animated counters on the homepage and Why Choose Us page.</p>
+
+    <form method="POST" action="/admin/settings" class="mt-6 grid sm:grid-cols-2 gap-5">
+      <div class="form-field">
+        <label for="commercialSpaces">Commercial Spaces</label>
+        <input type="number" id="commercialSpaces" name="commercialSpaces" value="<%= stats.commercialSpaces %>" />
+      </div>
+      <div class="form-field">
+        <label for="businessCategories">Business Categories</label>
+        <input type="number" id="businessCategories" name="businessCategories" value="<%= stats.businessCategories %>" />
+      </div>
+      <div class="form-field">
+        <label for="citiesCovered">Micro-Markets Covered</label>
+        <input type="number" id="citiesCovered" name="citiesCovered" value="<%= stats.citiesCovered %>" />
+      </div>
+      <div class="form-field">
+        <label for="brandsServed">Brands Served</label>
+        <input type="number" id="brandsServed" name="brandsServed" value="<%= stats.brandsServed %>" />
+      </div>
+      <div class="form-field">
+        <label for="sqftTransacted">Sq.Ft. Transacted</label>
+        <input type="number" id="sqftTransacted" name="sqftTransacted" value="<%= stats.sqftTransacted %>" />
+      </div>
+      <div class="form-field">
+        <label for="yearsExperience">Years of Experience</label>
+        <input type="number" id="yearsExperience" name="yearsExperience" value="<%= stats.yearsExperience %>" />
+      </div>
+      <div class="sm:col-span-2">
+        <button type="submit" class="btn-primary">Save Statistics</button>
+      </div>
+    </form>
+  </div>
+</div>

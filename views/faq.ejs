@@ -1,0 +1,26 @@
+<%- include('partials/page-hero', { eyebrow: 'FAQ', title: 'Frequently Asked Questions', subtitle: 'Answers to common questions about leasing, site selection, investment advisory and working with Axis Estate.' }) %>
+
+<section class="py-24">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-10">
+    <% Object.keys(grouped).forEach(function(category){ %>
+    <div data-reveal>
+      <h2 class="font-heading text-xl font-bold text-slate-900 mb-4"><%= category %></h2>
+      <div class="space-y-3">
+        <% grouped[category].forEach(function(f, idx){ %>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span><%= f.question %></span>
+            <i data-lucide="plus" class="w-4 h-4 shrink-0 faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p class="pb-5 px-6 text-sm text-slate-600 leading-relaxed"><%= f.answer %></p>
+          </div>
+        </div>
+        <% }) %>
+      </div>
+    </div>
+    <% }) %>
+  </div>
+</section>
+
+<%- include('partials/cta-banner') %>

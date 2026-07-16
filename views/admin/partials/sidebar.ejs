@@ -1,0 +1,24 @@
+<aside id="admin-sidebar" class="fixed inset-y-0 left-0 z-40 w-64 bg-primary text-slate-300 -translate-x-full lg:translate-x-0 transition-transform duration-300">
+  <div class="h-20 flex items-center gap-2 px-6 border-b border-white/10">
+    <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-accent text-primary text-sm font-extrabold">AE</span>
+    <span class="font-heading font-extrabold text-white">AXIS ESTATE</span>
+  </div>
+
+  <nav class="p-4 space-y-1">
+    <a href="/admin/dashboard" class="admin-nav-link <%= req.path === '/admin/dashboard' ? 'admin-nav-link-active' : '' %>"><i data-lucide="layout-dashboard" class="w-4.5 h-4.5"></i>Dashboard</a>
+    <a href="/admin/properties" class="admin-nav-link <%= req.path.startsWith('/admin/properties') ? 'admin-nav-link-active' : '' %>"><i data-lucide="building-2" class="w-4.5 h-4.5"></i>Properties</a>
+    <a href="/admin/blogs" class="admin-nav-link <%= req.path.startsWith('/admin/blogs') ? 'admin-nav-link-active' : '' %>"><i data-lucide="newspaper" class="w-4.5 h-4.5"></i>Blog Posts</a>
+    <a href="/admin/testimonials" class="admin-nav-link <%= req.path.startsWith('/admin/testimonials') ? 'admin-nav-link-active' : '' %>"><i data-lucide="quote" class="w-4.5 h-4.5"></i>Testimonials</a>
+    <a href="/admin/faqs" class="admin-nav-link <%= req.path.startsWith('/admin/faqs') ? 'admin-nav-link-active' : '' %>"><i data-lucide="circle-help" class="w-4.5 h-4.5"></i>FAQs</a>
+    <a href="/admin/leads" class="admin-nav-link <%= req.path.startsWith('/admin/leads') ? 'admin-nav-link-active' : '' %>"><i data-lucide="inbox" class="w-4.5 h-4.5"></i>Leads</a>
+    <a href="/admin/settings" class="admin-nav-link <%= req.path.startsWith('/admin/settings') ? 'admin-nav-link-active' : '' %>"><i data-lucide="settings" class="w-4.5 h-4.5"></i>Settings</a>
+
+    <div class="pt-4 mt-4 border-t border-white/10">
+      <a href="/" target="_blank" rel="noopener noreferrer" class="admin-nav-link"><i data-lucide="external-link" class="w-4.5 h-4.5"></i>View Website</a>
+      <form action="/admin/logout" method="POST">
+        <button type="submit" class="admin-nav-link w-full text-left"><i data-lucide="log-out" class="w-4.5 h-4.5"></i>Logout</button>
+      </form>
+    </div>
+  </nav>
+</aside>
+<div id="sidebar-overlay" class="hidden fixed inset-0 bg-slate-900/50 z-30 lg:hidden"></div>

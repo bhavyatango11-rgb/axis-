@@ -1,0 +1,73 @@
+<footer class="bg-primary text-slate-300">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <a href="/" class="flex items-center gap-2 font-heading font-extrabold text-xl text-white">
+          <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-accent text-primary text-sm font-extrabold">AE</span>
+          AXIS ESTATE
+        </a>
+        <p class="mt-4 text-sm leading-relaxed text-slate-400 max-w-sm">
+          Axis Estate is Jammu & Kashmir's premier commercial real estate advisory firm, connecting D2C brands, retail chains, restaurants and national franchises with high-potential commercial properties for leasing and expansion.
+        </p>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="<%= siteConfig.company.social.instagram %>" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+          <a href="<%= siteConfig.company.social.linkedin %>" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+          <a href="<%= siteConfig.company.social.facebook %>" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+          <a href="<%= siteConfig.company.social.twitter %>" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="footer-social"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="/about" class="footer-link">About Us</a></li>
+          <li><a href="/properties" class="footer-link">Properties</a></li>
+          <li><a href="/why-choose-us" class="footer-link">Why Choose Us</a></li>
+          <li><a href="/process" class="footer-link">Our Process</a></li>
+          <li><a href="/testimonials" class="footer-link">Testimonials</a></li>
+          <li><a href="/blog" class="footer-link">Blog</a></li>
+          <li><a href="/faq" class="footer-link">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Services</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="/services#commercial-leasing" class="footer-link">Commercial Leasing</a></li>
+          <li><a href="/services#retail-expansion" class="footer-link">Retail Expansion</a></li>
+          <li><a href="/services#site-selection" class="footer-link">Site Selection</a></li>
+          <li><a href="/services#lease-negotiation" class="footer-link">Lease Negotiation</a></li>
+          <li><a href="/services#investment-advisory" class="footer-link">Investment Advisory</a></li>
+          <li><a href="/services" class="footer-link">View All Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="space-y-3 text-sm text-slate-400">
+          <li class="flex items-start gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0 text-accent"></i><span>Shop No. 71, Janipur Colony, Jammu, J&K 180007, India</span></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="mail" class="w-4 h-4 shrink-0 text-accent"></i><a href="mailto:<%= siteConfig.company.email %>" class="footer-link"><%= siteConfig.company.email %></a></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="clock" class="w-4 h-4 shrink-0 text-accent"></i><span>Mon–Sat, 10 AM–7 PM</span></li>
+        </ul>
+        <form id="newsletter-form" class="mt-5 flex gap-2">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input id="newsletter-email" type="email" required placeholder="Your email" class="min-w-0 flex-1 rounded-lg bg-white/10 border border-white/10 px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-accent" />
+          <button type="submit" class="rounded-lg bg-accent text-primary px-3 py-2 text-sm font-semibold hover:bg-amber-400 transition-colors">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; <%= new Date().getFullYear() %> Axis Estate. All rights reserved.</p>
+      <div class="flex items-center gap-6">
+        <a href="/privacy-policy" class="hover:text-slate-300 transition-colors">Privacy Policy</a>
+        <a href="/terms" class="hover:text-slate-300 transition-colors">Terms of Service</a>
+        <a href="/contact" class="hover:text-slate-300 transition-colors">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 z-50 hidden h-11 w-11 items-center justify-center rounded-full bg-primary text-white shadow-lg hover:bg-secondary transition-all">
+  <i data-lucide="arrow-up" class="w-5 h-5"></i>
+</button>

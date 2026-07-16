@@ -1,0 +1,17 @@
+<article class="blog-card group" data-reveal>
+  <a href="/blog/<%= post.slug %>" class="block relative aspect-[16/10] overflow-hidden rounded-t-2xl bg-slate-100">
+    <img src="<%= post.image %>" alt="<%= post.title %>" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105" />
+    <span class="absolute top-3 left-3 badge-category"><%= post.category %></span>
+  </a>
+  <div class="p-5">
+    <div class="flex items-center gap-3 text-xs text-slate-500">
+      <span class="flex items-center gap-1"><i data-lucide="user" class="w-3.5 h-3.5"></i><%= post.author %></span>
+      <span class="flex items-center gap-1"><i data-lucide="calendar" class="w-3.5 h-3.5"></i><%= new Date(post.publishedAt).toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' }) %></span>
+    </div>
+    <h3 class="mt-2.5 font-heading font-bold text-slate-900 leading-snug line-clamp-2">
+      <a href="/blog/<%= post.slug %>" class="hover:text-secondary transition-colors"><%= post.title %></a>
+    </h3>
+    <p class="mt-2 text-sm text-slate-600 line-clamp-2"><%= post.excerpt %></p>
+    <a href="/blog/<%= post.slug %>" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:gap-2.5 transition-all">Read Article <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+  </div>
+</article>

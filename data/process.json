@@ -1,0 +1,10 @@
+[
+  { "step": 1, "title": "Discovery", "icon": "search", "description": "We start with a deep-dive call to understand your brand format, category, target catchments and expansion timeline." },
+  { "step": 2, "title": "Requirement Analysis", "icon": "clipboard-list", "description": "Our team translates your requirements into a precise site brief — area, frontage, budget, footfall and infrastructure needs." },
+  { "step": 3, "title": "Property Shortlisting", "icon": "list-checks", "description": "We curate a shortlist of verified properties matched against your brief, backed by catchment and footfall data." },
+  { "step": 4, "title": "Site Visits", "icon": "map-pin", "description": "We coordinate and accompany site visits, providing on-ground assessment notes for every shortlisted property." },
+  { "step": 5, "title": "Negotiation", "icon": "handshake", "description": "Our negotiation team secures the best commercial terms on rent, escalation, lock-in and CAM charges on your behalf." },
+  { "step": 6, "title": "Documentation", "icon": "file-text", "description": "We coordinate lease drafting, legal review and documentation to keep your timeline on track and risk-free." },
+  { "step": 7, "title": "Lease Closure", "icon": "check-circle-2", "description": "We manage signing, registration and stamp duty formalities through to full lease closure." },
+  { "step": 8, "title": "Handover", "icon": "key-round", "description": "We support possession handover and fit-out coordination, ensuring a smooth transition to store launch." }
+]

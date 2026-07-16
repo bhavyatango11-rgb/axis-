@@ -1,0 +1,27 @@
+node_modules/
+.env
+npm-debug.log*
+
+# Build output
+public/css/style.css
+public/vendor/
+
+# Uploads (keep folder structure, ignore uploaded files)
+uploads/properties/*
+uploads/blogs/*
+uploads/testimonials/*
+!uploads/properties/.gitkeep
+!uploads/blogs/.gitkeep
+!uploads/testimonials/.gitkeep
+
+# Sessions
+sessions/
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Data backups
+data/*.bak.json

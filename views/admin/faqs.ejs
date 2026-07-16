@@ -1,0 +1,30 @@
+<div class="flex items-center justify-between mb-6">
+  <p class="text-sm text-slate-500"><%= faqs.length %> FAQ<%= faqs.length === 1 ? '' : 's' %></p>
+  <a href="/admin/faqs/new" class="btn-primary btn-sm"><i data-lucide="plus" class="w-4 h-4"></i>Add FAQ</a>
+</div>
+
+<div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+  <div class="overflow-x-auto">
+    <table class="admin-table">
+      <thead><tr><th>Order</th><th>Question</th><th>Category</th><th class="text-right">Actions</th></tr></thead>
+      <tbody>
+        <% if (!faqs.length) { %>
+        <tr><td colspan="4" class="text-center text-slate-400 py-10">No FAQs yet.</td></tr>
+        <% } %>
+        <% faqs.forEach(function(f){ %>
+        <tr>
+          <td><%= f.order %></td>
+          <td class="max-w-md truncate"><%= f.question %></td>
+          <td><%= f.category %></td>
+          <td class="text-right whitespace-nowrap">
+            <a href="/admin/faqs/<%= f.id %>/edit" class="admin-icon-btn" aria-label="Edit"><i data-lucide="pencil" class="w-4 h-4"></i></a>
+            <form action="/admin/faqs/<%= f.id %>/delete" method="POST" class="inline" data-confirm="Delete this FAQ?">
+              <button type="submit" class="admin-icon-btn admin-icon-btn-danger" aria-label="Delete"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </form>
+          </td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>

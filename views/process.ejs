@@ -1,0 +1,23 @@
+<%- include('partials/page-hero', { eyebrow: 'Our Process', title: 'A Structured Path from Discovery to Handover', subtitle: 'Every mandate follows the same disciplined 8-step process — so you always know exactly where your search stands.' }) %>
+
+<section class="py-24">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div class="relative">
+      <div class="timeline-line"></div>
+      <div class="space-y-10">
+        <% steps.forEach(function(s, i){ %>
+        <div class="timeline-item <%= i % 2 === 0 ? 'timeline-left' : 'timeline-right' %>" data-reveal>
+          <div class="timeline-dot"><i data-lucide="<%= s.icon %>" class="w-3.5 h-3.5"></i></div>
+          <div class="timeline-card">
+            <span class="text-xs font-semibold uppercase tracking-wide text-accent">Step <%= s.step %></span>
+            <h3 class="mt-1 font-heading font-bold text-lg text-slate-900"><%= s.title %></h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed"><%= s.description %></p>
+          </div>
+        </div>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/cta-banner') %>

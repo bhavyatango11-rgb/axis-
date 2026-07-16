@@ -1,0 +1,38 @@
+<div class="flex items-center justify-between mb-6">
+  <p class="text-sm text-slate-500"><%= blogs.length %> post<%= blogs.length === 1 ? '' : 's' %></p>
+  <a href="/admin/blogs/new" class="btn-primary btn-sm"><i data-lucide="plus" class="w-4 h-4"></i>Add Blog Post</a>
+</div>
+
+<div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+  <div class="overflow-x-auto">
+    <table class="admin-table">
+      <thead>
+        <tr><th>Title</th><th>Category</th><th>Author</th><th>Published</th><th>Date</th><th class="text-right">Actions</th></tr>
+      </thead>
+      <tbody>
+        <% if (!blogs.length) { %>
+        <tr><td colspan="6" class="text-center text-slate-400 py-10">No blog posts yet. <a href="/admin/blogs/new" class="text-secondary font-semibold">Write your first post</a>.</td></tr>
+        <% } %>
+        <% blogs.forEach(function(b){ %>
+        <tr>
+          <td class="flex items-center gap-3">
+            <img src="<%= b.image %>" alt="" class="h-10 w-14 rounded-md object-cover bg-slate-100" />
+            <span class="font-medium text-slate-800 max-w-[260px] truncate"><%= b.title %></span>
+          </td>
+          <td><%= b.category %></td>
+          <td><%= b.author %></td>
+          <td><span class="lead-status <%= b.published ? 'lead-status-new' : 'lead-status-closed' %>"><%= b.published ? 'Published' : 'Draft' %></span></td>
+          <td class="text-xs text-slate-400"><%= new Date(b.publishedAt).toLocaleDateString('en-IN') %></td>
+          <td class="text-right whitespace-nowrap">
+            <a href="/blog/<%= b.slug %>" target="_blank" rel="noopener noreferrer" class="admin-icon-btn" aria-label="View"><i data-lucide="eye" class="w-4 h-4"></i></a>
+            <a href="/admin/blogs/<%= b.id %>/edit" class="admin-icon-btn" aria-label="Edit"><i data-lucide="pencil" class="w-4 h-4"></i></a>
+            <form action="/admin/blogs/<%= b.id %>/delete" method="POST" class="inline" data-confirm="Delete this blog post? This cannot be undone.">
+              <button type="submit" class="admin-icon-btn admin-icon-btn-danger" aria-label="Delete"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </form>
+          </td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>

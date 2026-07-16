@@ -1,0 +1,44 @@
+<a href="/admin/testimonials" class="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-secondary mb-6"><i data-lucide="arrow-left" class="w-4 h-4"></i>Back to Testimonials</a>
+
+<form method="POST" action="<%= isEdit ? '/admin/testimonials/' + testimonial.id + '/edit' : '/admin/testimonials/new' %>" enctype="multipart/form-data" class="bg-white rounded-2xl border border-slate-100 shadow-sm p-7 space-y-6 max-w-2xl">
+  <div class="grid sm:grid-cols-2 gap-5">
+    <div class="form-field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" value="<%= testimonial.name || '' %>" required />
+    </div>
+    <div class="form-field">
+      <label for="designation">Designation</label>
+      <input type="text" id="designation" name="designation" value="<%= testimonial.designation || '' %>" />
+    </div>
+    <div class="form-field">
+      <label for="company">Company</label>
+      <input type="text" id="company" name="company" value="<%= testimonial.company || '' %>" />
+    </div>
+    <div class="form-field">
+      <label for="rating">Rating (1-5)</label>
+      <input type="number" id="rating" name="rating" min="1" max="5" value="<%= testimonial.rating || 5 %>" />
+    </div>
+  </div>
+
+  <div class="form-field">
+    <label for="quote">Quote</label>
+    <textarea id="quote" name="quote" rows="4" required><%= testimonial.quote || '' %></textarea>
+  </div>
+
+  <div class="grid sm:grid-cols-2 gap-5 items-end">
+    <div class="form-field">
+      <label for="image">Photo</label>
+      <input type="file" id="image" name="image" accept="image/*" />
+      <% if (testimonial.image) { %><img src="<%= testimonial.image %>" alt="" class="mt-2 h-16 w-16 rounded-full object-cover" /><% } %>
+    </div>
+    <div class="flex items-center gap-2 pb-2">
+      <input type="checkbox" id="featured" name="featured" <%= testimonial.featured ? 'checked' : '' %> class="h-4 w-4 rounded border-slate-300 text-secondary" />
+      <label for="featured" class="text-sm text-slate-700">Show on homepage (featured)</label>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-3 pt-2">
+    <button type="submit" class="btn-primary"><%= isEdit ? 'Update Testimonial' : 'Add Testimonial' %></button>
+    <a href="/admin/testimonials" class="btn-secondary">Cancel</a>
+  </div>
+</form>

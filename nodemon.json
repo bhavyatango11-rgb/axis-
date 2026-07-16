@@ -1,0 +1,5 @@
+{
+  "ignore": ["data/*.json", "uploads/**", "sessions/**", "public/vendor/**", "public/css/style.css", "node_modules/**"],
+  "ext": "js,ejs,json",
+  "delay": 500
+}

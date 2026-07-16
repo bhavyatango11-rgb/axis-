@@ -1,0 +1,32 @@
+{
+  "story": [
+    "AXIS ESTATE was founded in Jammu with a simple observation: national brands wanted to expand into Jammu & Kashmir, but had no trustworthy, professional real estate partner who understood both the local market and the standards a national brand expects.",
+    "What began as a small advisory practice serving a handful of regional retail clients has grown into the region's leading commercial real estate advisory firm, with active mandates across restaurants, fashion, banking, healthcare, fitness and franchise categories.",
+    "Today, we work at the intersection of institutional-grade process and genuine on-ground local expertise — verified listings, data-backed site selection, and negotiation support that protects our clients' interests at every step."
+  ],
+  "mission": "To connect India's fastest-growing brands with premium commercial real estate across Jammu & Kashmir, through verified listings, data-driven advisory and end-to-end transaction support.",
+  "vision": "To be the most trusted commercial real estate advisory firm in North India, setting the standard for transparency and professionalism in tier-2 market real estate.",
+  "values": [
+    { "title": "Transparency", "icon": "eye", "description": "Every listing is verified. Every recommendation is backed by data, not just commission incentive." },
+    { "title": "Client-First Advisory", "icon": "heart-handshake", "description": "We tell clients when a property doesn't fit their needs, even when it costs us a deal." },
+    { "title": "Local Expertise", "icon": "map", "description": "Deep, on-ground knowledge of Jammu & Kashmir's commercial corridors that outside brokers simply don't have." },
+    { "title": "Professional Rigor", "icon": "shield-check", "description": "Institutional-grade process — documentation, diligence and negotiation — applied to every transaction, regardless of size." }
+  ],
+  "timeline": [
+    { "year": "2018", "title": "Founded in Jammu", "description": "AXIS ESTATE established with a focus on connecting regional retail brands with verified commercial properties." },
+    { "year": "2020", "title": "Expanded to Franchise Advisory", "description": "Launched dedicated franchise expansion advisory as national QSR and fashion brands began entering the region." },
+    { "year": "2022", "title": "Investment Advisory Practice Launched", "description": "Built out institutional and HNI investment advisory services for commercial acquisitions." },
+    { "year": "2024", "title": "100+ Commercial Mandates Closed", "description": "Crossed 100 successfully closed leasing and acquisition mandates across 20+ business categories." },
+    { "year": "2026", "title": "Regional Market Leader", "description": "Recognized as the leading commercial real estate advisory firm for brand expansion across Jammu & Kashmir." }
+  ],
+  "whyAxis": [
+    { "title": "Professional Advisors", "icon": "user-check", "description": "A dedicated team of site selection, negotiation and legal documentation specialists." },
+    { "title": "Local Market Expertise", "icon": "map-pin", "description": "Deep knowledge of Jammu & Kashmir's commercial corridors, rental benchmarks and regulatory landscape." },
+    { "title": "Strong Brand Network", "icon": "network", "description": "Active relationships with national and regional brands across 20+ business categories." },
+    { "title": "Verified Listings", "icon": "badge-check", "description": "Every property is verified for ownership and documentation before it reaches our clients." },
+    { "title": "Negotiation Support", "icon": "handshake", "description": "Hands-on negotiation support that has saved clients significant cost versus opening asks." },
+    { "title": "Market Intelligence", "icon": "bar-chart-3", "description": "Proprietary data on footfall, catchments and category saturation across the region." },
+    { "title": "Investment Guidance", "icon": "line-chart", "description": "Balanced, risk-aware advisory for institutional and HNI commercial real estate investors." },
+    { "title": "End-to-End Assistance", "icon": "workflow", "description": "From discovery to handover, a single accountable team manages your entire transaction." }
+  ]
+}

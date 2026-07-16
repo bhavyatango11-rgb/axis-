@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g1286095031" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(51)">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <radialGradient id="glow1286095031" cx="71%" cy="26%" r="65%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid1286095031" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1286095031)"/>
+  <rect width="800" height="600" fill="url(#glow1286095031)"/>
+  <rect width="800" height="600" fill="url(#grid1286095031)"/>
+  <g transform="translate(650,470) rotate(11)" opacity="0.18">
+    <rect x="-60" y="-60" width="120" height="120" rx="24" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <rect x="-32" y="-32" width="64" height="64" rx="14" fill="none" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <text x="56" y="520" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" opacity="0.95">SHOWROOM</text>
+  <text x="56" y="552" font-family="Inter, Arial, sans-serif" font-size="17" fill="#cbd5e1">Satwari, Jammu</text>
+  <g transform="translate(56,56)">
+    <rect width="40" height="40" rx="10" fill="#F59E0B"/>
+    <text x="20" y="27" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A" text-anchor="middle">AE</text>
+  </g>
+</svg>

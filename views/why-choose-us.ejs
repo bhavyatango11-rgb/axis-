@@ -1,0 +1,45 @@
+<%- include('partials/page-hero', { eyebrow: 'Why Choose Axis Estate', title: 'A Real Estate Partner That Protects Your Interests', subtitle: 'Professional advisors, verified listings and local expertise — built for brands that expect national-standard execution.' }) %>
+
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <% whyAxis.forEach(function(w){ %>
+      <div class="value-card" data-reveal>
+        <div class="service-icon"><i data-lucide="<%= w.icon %>" class="w-5 h-5"></i></div>
+        <h3 class="mt-4 font-heading font-bold text-slate-900"><%= w.title %></h3>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed"><%= w.description %></p>
+      </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-primary relative overflow-hidden">
+  <div class="absolute inset-0 hero-grid opacity-10"></div>
+  <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto text-center" data-reveal>
+      <p class="eyebrow justify-center text-accent">By The Numbers</p>
+      <h2 class="section-title text-white">Results That Speak for Themselves</h2>
+    </div>
+    <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div data-reveal>
+        <p class="font-heading text-4xl sm:text-5xl font-extrabold text-white"><span data-counter="<%= stats.commercialSpaces %>">0</span>+</p>
+        <p class="mt-2 text-sm text-slate-400">Commercial Spaces Transacted</p>
+      </div>
+      <div data-reveal>
+        <p class="font-heading text-4xl sm:text-5xl font-extrabold text-white"><span data-counter="<%= stats.businessCategories %>">0</span>+</p>
+        <p class="mt-2 text-sm text-slate-400">Business Categories Served</p>
+      </div>
+      <div data-reveal>
+        <p class="font-heading text-4xl sm:text-5xl font-extrabold text-white"><span data-counter="<%= stats.brandsServed %>">0</span>+</p>
+        <p class="mt-2 text-sm text-slate-400">Brands & Franchises Served</p>
+      </div>
+      <div data-reveal>
+        <p class="font-heading text-4xl sm:text-5xl font-extrabold text-white"><span data-counter="<%= stats.yearsExperience %>">0</span>+</p>
+        <p class="mt-2 text-sm text-slate-400">Years of Market Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/cta-banner') %>

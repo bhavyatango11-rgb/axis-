@@ -1,0 +1,43 @@
+<%- include('partials/page-hero', { eyebrow: 'Insights', title: 'Commercial Real Estate Insights & Blog', subtitle: 'Market analysis, expansion strategy and leasing advice for brands and investors navigating Jammu & Kashmir.' }) %>
+
+<section class="py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <form method="GET" action="/blog" class="filter-bar" data-reveal>
+      <div class="filter-field">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400"></i>
+        <input type="text" name="q" value="<%= filters.q %>" placeholder="Search articles..." class="filter-input" />
+      </div>
+      <select name="category" class="filter-select" aria-label="Filter by category">
+        <option value="">All Categories</option>
+        <% categories.forEach(function(c){ %>
+        <option value="<%= c %>" <%= filters.category === c ? 'selected' : '' %>><%= c %></option>
+        <% }) %>
+      </select>
+      <button type="submit" class="btn-primary btn-sm">Search</button>
+      <% if (filters.q || filters.category) { %><a href="/blog" class="btn-secondary btn-sm">Clear</a><% } %>
+    </form>
+
+    <% if (posts.length) { %>
+    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% posts.forEach(function(post){ %>
+      <%- include('partials/blog-card', { post }) %>
+      <% }) %>
+    </div>
+
+    <% if (pagination.totalPages > 1) { %>
+    <nav class="mt-12 flex items-center justify-center gap-2" aria-label="Blog pagination">
+      <% for (let i = 1; i <= pagination.totalPages; i++) { %>
+      <a href="/blog?page=<%= i %><%= filters.q ? '&q=' + encodeURIComponent(filters.q) : '' %><%= filters.category ? '&category=' + encodeURIComponent(filters.category) : '' %>"
+         class="pagination-link <%= i === pagination.currentPage ? 'pagination-link-active' : '' %>"><%= i %></a>
+      <% } %>
+    </nav>
+    <% } %>
+    <% } else { %>
+    <div class="mt-16 text-center py-16">
+      <i data-lucide="search-x" class="w-10 h-10 text-slate-300 mx-auto"></i>
+      <p class="mt-4 text-slate-500">No articles match your search.</p>
+      <a href="/blog" class="btn-secondary mt-6 inline-flex">Reset Search</a>
+    </div>
+    <% } %>
+  </div>
+</section>

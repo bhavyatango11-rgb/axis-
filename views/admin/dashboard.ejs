@@ -1,0 +1,52 @@
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+  <div class="admin-stat-card">
+    <div class="admin-stat-icon bg-secondary/10 text-secondary"><i data-lucide="building-2" class="w-5 h-5"></i></div>
+    <p class="mt-4 text-2xl font-heading font-extrabold text-slate-900"><%= counts.properties %></p>
+    <p class="text-sm text-slate-500">Total Properties</p>
+    <p class="mt-1 text-xs text-emerald-600"><%= counts.availableProperties %> available</p>
+  </div>
+  <div class="admin-stat-card">
+    <div class="admin-stat-icon bg-accent/10 text-accent"><i data-lucide="newspaper" class="w-5 h-5"></i></div>
+    <p class="mt-4 text-2xl font-heading font-extrabold text-slate-900"><%= counts.blogs %></p>
+    <p class="text-sm text-slate-500">Blog Posts</p>
+  </div>
+  <div class="admin-stat-card">
+    <div class="admin-stat-icon bg-primary/10 text-primary"><i data-lucide="quote" class="w-5 h-5"></i></div>
+    <p class="mt-4 text-2xl font-heading font-extrabold text-slate-900"><%= counts.testimonials %></p>
+    <p class="text-sm text-slate-500">Testimonials</p>
+  </div>
+  <div class="admin-stat-card">
+    <div class="admin-stat-icon bg-rose-100 text-rose-600"><i data-lucide="inbox" class="w-5 h-5"></i></div>
+    <p class="mt-4 text-2xl font-heading font-extrabold text-slate-900"><%= counts.leads %></p>
+    <p class="text-sm text-slate-500">Total Leads</p>
+    <p class="mt-1 text-xs text-rose-600"><%= counts.newLeads %> new</p>
+  </div>
+</div>
+
+<div class="mt-8 bg-white rounded-2xl border border-slate-100 shadow-sm">
+  <div class="flex items-center justify-between p-6 border-b border-slate-100">
+    <h2 class="font-heading font-bold text-slate-900">Recent Leads</h2>
+    <a href="/admin/leads" class="text-sm font-semibold text-secondary hover:underline">View All</a>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="admin-table">
+      <thead>
+        <tr><th>Name</th><th>Contact</th><th>Requirement</th><th>Status</th><th>Received</th></tr>
+      </thead>
+      <tbody>
+        <% if (!recentLeads.length) { %>
+        <tr><td colspan="5" class="text-center text-slate-400 py-8">No leads yet.</td></tr>
+        <% } %>
+        <% recentLeads.forEach(function(l){ %>
+        <tr>
+          <td class="font-medium text-slate-800"><%= l.name %><% if (l.company) { %><span class="block text-xs text-slate-400"><%= l.company %></span><% } %></td>
+          <td><%= l.email %><span class="block text-xs text-slate-400"><%= l.phone %></span></td>
+          <td class="max-w-xs truncate"><%= l.requirement || l.message %></td>
+          <td><span class="lead-status lead-status-<%= l.status.toLowerCase().replace(/\s+/g,'-') %>"><%= l.status %></span></td>
+          <td class="text-xs text-slate-400"><%= new Date(l.createdAt).toLocaleDateString('en-IN') %></td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>

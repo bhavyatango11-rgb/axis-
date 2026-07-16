@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+  <defs>
+    <linearGradient id="i768430031" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(131)">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="270" fill="url(#i768430031)"/>
+  <circle cx="211" cy="171" r="90" fill="#F59E0B" opacity="0.12"/>
+  <text x="30" y="230" font-family="Manrope, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Corporate Offices</text>
+</svg>

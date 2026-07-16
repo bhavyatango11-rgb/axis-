@@ -1,0 +1,39 @@
+<div class="flex items-center justify-between mb-6">
+  <p class="text-sm text-slate-500"><%= properties.length %> propert<%= properties.length === 1 ? 'y' : 'ies' %></p>
+  <a href="/admin/properties/new" class="btn-primary btn-sm"><i data-lucide="plus" class="w-4 h-4"></i>Add Property</a>
+</div>
+
+<div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+  <div class="overflow-x-auto">
+    <table class="admin-table">
+      <thead>
+        <tr><th>Property</th><th>Category</th><th>Location</th><th>Price</th><th>Status</th><th>Featured</th><th class="text-right">Actions</th></tr>
+      </thead>
+      <tbody>
+        <% if (!properties.length) { %>
+        <tr><td colspan="7" class="text-center text-slate-400 py-10">No properties yet. <a href="/admin/properties/new" class="text-secondary font-semibold">Add your first property</a>.</td></tr>
+        <% } %>
+        <% properties.forEach(function(p){ %>
+        <tr>
+          <td class="flex items-center gap-3">
+            <img src="<%= p.image %>" alt="" class="h-10 w-14 rounded-md object-cover bg-slate-100" />
+            <span class="font-medium text-slate-800 max-w-[220px] truncate"><%= p.title %></span>
+          </td>
+          <td><%= p.category %></td>
+          <td><%= p.location %></td>
+          <td>&#8377;<%= p.price.toLocaleString('en-IN') %></td>
+          <td><span class="lead-status <%= p.status === 'Available' ? 'lead-status-new' : 'lead-status-closed' %>"><%= p.status %></span></td>
+          <td><%= p.featured ? 'Yes' : 'No' %></td>
+          <td class="text-right whitespace-nowrap">
+            <a href="/properties/<%= p.slug %>" target="_blank" rel="noopener noreferrer" class="admin-icon-btn" aria-label="View"><i data-lucide="eye" class="w-4 h-4"></i></a>
+            <a href="/admin/properties/<%= p.id %>/edit" class="admin-icon-btn" aria-label="Edit"><i data-lucide="pencil" class="w-4 h-4"></i></a>
+            <form action="/admin/properties/<%= p.id %>/delete" method="POST" class="inline" data-confirm="Delete this property? This cannot be undone.">
+              <button type="submit" class="admin-icon-btn admin-icon-btn-danger" aria-label="Delete"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </form>
+          </td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+<%- include('partials/page-hero', { eyebrow: 'Our Services', title: 'End-to-End Commercial Real Estate Services', subtitle: 'From site selection to lease closure, we manage every step of your commercial real estate journey so your team can focus on running the business.' }) %>
+
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
+    <% services.forEach(function(s, i){ %>
+    <div id="<%= s.id %>" class="scroll-mt-28 grid lg:grid-cols-2 gap-12 items-center <%= i % 2 === 1 ? 'lg:[&>*:first-child]:order-2' : '' %>" data-reveal>
+      <div>
+        <div class="service-icon"><i data-lucide="<%= s.icon %>" class="w-6 h-6"></i></div>
+        <h2 class="mt-5 font-heading text-2xl sm:text-3xl font-extrabold text-slate-900"><%= s.title %></h2>
+        <p class="mt-4 text-slate-600 leading-relaxed"><%= s.description %></p>
+        <ul class="mt-6 space-y-3">
+          <% s.benefits.forEach(function(b){ %>
+          <li class="flex items-start gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4.5 h-4.5 text-secondary shrink-0 mt-0.5"></i><%= b %></li>
+          <% }) %>
+        </ul>
+        <a href="/contact?service=<%= encodeURIComponent(s.title) %>" class="btn-primary mt-8"><%= s.cta %> <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+      <div class="service-visual">
+        <i data-lucide="<%= s.icon %>" class="w-24 h-24 text-white/20"></i>
+      </div>
+    </div>
+    <% }) %>
+  </div>
+</section>
+
+<%- include('partials/cta-banner') %>

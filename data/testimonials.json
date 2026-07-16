@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Ankit Verma",
+    "designation": "Regional Expansion Manager",
+    "company": "A National QSR Chain",
+    "rating": 5,
+    "image": "/images/testimonials/client-1.svg",
+    "quote": "AXIS ESTATE shortlisted six sites within our target catchment in under three weeks, and the lease negotiation support saved us close to 18% versus the landlord's opening ask. Our Jammu store opened on schedule because of how thoroughly they handled documentation.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Simran Kaur",
+    "designation": "Head of Retail Operations",
+    "company": "A Fashion Retail Brand",
+    "rating": 5,
+    "image": "/images/testimonials/client-2.svg",
+    "quote": "What stood out was their market intelligence — they flagged category saturation issues in two locations we were considering before we wasted time on site visits. Their local network got us into a high-street unit that wasn't even publicly listed.",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Rajesh Thakur",
+    "designation": "Franchise Development Director",
+    "company": "A Fitness Franchise Chain",
+    "rating": 5,
+    "image": "/images/testimonials/client-3.svg",
+    "quote": "We've expanded into eight tier-2 cities and Axis Estate's process was by far the most structured — clear requirement analysis, honest shortlists, and they pushed back when a property didn't fit our unit economics instead of just chasing a deal.",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Meera Chib",
+    "designation": "Commercial Property Owner",
+    "company": "Panama Chowk, Jammu",
+    "rating": 5,
+    "image": "/images/testimonials/client-4.svg",
+    "quote": "They found us a national banking tenant for a unit that had sat vacant for eight months, and handled the entire negotiation and documentation process professionally from our side as well.",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Vikram Sood",
+    "designation": "VP Investments",
+    "company": "A Family Office",
+    "rating": 5,
+    "image": "/images/testimonials/client-5.svg",
+    "quote": "Their investment advisory team gave us a genuinely balanced risk assessment on a commercial building acquisition, including flagging tenant concentration risk we hadn't fully priced in. That level of candor is rare in this market.",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Divya Raina",
+    "designation": "Category Head, Pharmacy Retail",
+    "company": "A Pharmacy Chain",
+    "rating": 4,
+    "image": "/images/testimonials/client-6.svg",
+    "quote": "Fast, responsive, and they clearly understand what pharmacy retail needs from a location — catchment density, parking, and visibility. We've now signed three locations through them.",
+    "featured": true
+  }
+]

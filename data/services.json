@@ -1,0 +1,128 @@
+[
+  {
+    "id": "commercial-leasing",
+    "icon": "building-2",
+    "title": "Commercial Leasing",
+    "shortDescription": "End-to-end leasing advisory for brands seeking retail, office and warehouse space.",
+    "description": "We manage the entire leasing journey — from requirement definition to shortlisting, negotiation and lease execution — so your team can focus on running the business, not chasing landlords.",
+    "benefits": [
+      "Curated shortlist matched to your format and budget",
+      "Landlord negotiation handled by local experts",
+      "Lease documentation and registration support",
+      "Post-signing handover coordination"
+    ],
+    "cta": "Start Your Leasing Search"
+  },
+  {
+    "id": "retail-expansion",
+    "icon": "trending-up",
+    "title": "Retail Expansion Advisory",
+    "shortDescription": "Structured multi-city expansion planning for retail and F&B brands entering J&K.",
+    "description": "For brands planning a multi-store rollout, we build a phased expansion roadmap grounded in catchment data, category saturation analysis and realistic capex sequencing.",
+    "benefits": [
+      "Market-entry sequencing and prioritization",
+      "Catchment and trade-area analysis",
+      "Competitive saturation mapping",
+      "Rollout timeline and budget planning"
+    ],
+    "cta": "Plan Your Expansion"
+  },
+  {
+    "id": "site-selection",
+    "icon": "map-pin",
+    "title": "Site Selection",
+    "shortDescription": "Data-backed site evaluation beyond footfall and frontage.",
+    "description": "Our site selection framework evaluates catchment income profile, co-tenancy quality, regulatory readiness and lease structure flexibility — not just visible footfall — to predict long-term unit economics.",
+    "benefits": [
+      "7-point site evaluation framework",
+      "On-ground footfall and catchment studies",
+      "Regulatory and clearance pre-checks",
+      "Comparative site scoring reports"
+    ],
+    "cta": "Request a Site Evaluation"
+  },
+  {
+    "id": "property-acquisition",
+    "icon": "key-round",
+    "title": "Property Acquisition",
+    "shortDescription": "Sourcing and diligence support for outright commercial property purchases.",
+    "description": "For brands and investors looking to own rather than lease, we source acquisition-ready commercial assets and coordinate title verification, valuation and closing support.",
+    "benefits": [
+      "Off-market acquisition sourcing",
+      "Title and encumbrance diligence coordination",
+      "Valuation benchmarking",
+      "Closing and registration support"
+    ],
+    "cta": "Explore Acquisition Options"
+  },
+  {
+    "id": "market-research",
+    "icon": "bar-chart-3",
+    "title": "Market Research",
+    "shortDescription": "Ground-truth commercial real estate data for the Jammu & Kashmir market.",
+    "description": "We maintain proprietary data on rental benchmarks, footfall patterns and category saturation across Jammu & Kashmir's key commercial corridors, informing every recommendation we make.",
+    "benefits": [
+      "Rental rate benchmarking by micro-market",
+      "Category saturation mapping",
+      "Demographic and catchment profiling",
+      "Custom market-entry feasibility reports"
+    ],
+    "cta": "Request Market Data"
+  },
+  {
+    "id": "lease-negotiation",
+    "icon": "handshake",
+    "title": "Lease Negotiation",
+    "shortDescription": "Protecting tenant interests on rent, escalation, lock-in and exit terms.",
+    "description": "Our negotiation team reviews every material clause — escalation caps, co-tenancy protection, CAM allocation and exit terms — to prevent the hidden cost exposure common in tier-2 market leases.",
+    "benefits": [
+      "Clause-by-clause lease review",
+      "Escalation and CAM cost capping",
+      "Co-tenancy and exclusivity protection",
+      "Exit and renewal term structuring"
+    ],
+    "cta": "Get Lease Support"
+  },
+  {
+    "id": "investment-advisory",
+    "icon": "line-chart",
+    "title": "Commercial Investment Advisory",
+    "shortDescription": "Yield analysis and risk assessment for institutional and HNI investors.",
+    "description": "We advise investors on commercial asset acquisition with a clear-eyed view of rental yield potential, tenant concentration risk and exit liquidity — grounded in on-ground market data, not projections alone.",
+    "benefits": [
+      "Rental yield and cap rate analysis",
+      "Tenant concentration risk assessment",
+      "Portfolio diversification guidance",
+      "Exit strategy planning"
+    ],
+    "cta": "Speak to Our Investment Team"
+  },
+  {
+    "id": "location-intelligence",
+    "icon": "radar",
+    "title": "Location Intelligence",
+    "shortDescription": "Proprietary catchment and footfall data to de-risk site decisions.",
+    "description": "Our location intelligence combines on-ground footfall counts, demographic data and competitive mapping into a single comparative view, so expansion decisions are backed by evidence, not instinct.",
+    "benefits": [
+      "Footfall and dwell-time studies",
+      "Demographic and income overlays",
+      "Competitor density mapping",
+      "Custom location scorecards"
+    ],
+    "cta": "Access Location Intelligence"
+  },
+  {
+    "id": "property-marketing",
+    "icon": "megaphone",
+    "title": "Property Marketing for Owners",
+    "shortDescription": "Getting vacant commercial assets in front of qualified national brand tenants.",
+    "description": "We market your commercial property directly to our network of active brand mandates, manage tenant qualification, and support you through negotiation and documentation to close with a reliable tenant.",
+    "benefits": [
+      "Direct access to our active brand network",
+      "Professional listing and marketing",
+      "Tenant creditworthiness vetting",
+      "Negotiation and documentation support"
+    ],
+    "cta": "List Your Property"
+  }
+]

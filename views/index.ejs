@@ -1,0 +1,207 @@
+<!-- Hero -->
+<section class="relative overflow-hidden bg-primary pt-32 pb-24 lg:pt-44 lg:pb-32">
+  <div class="absolute inset-0 hero-gradient"></div>
+  <div class="absolute inset-0 hero-grid opacity-20"></div>
+  <div class="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-secondary/30 blur-3xl hero-shape"></div>
+  <div class="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-accent/20 blur-3xl hero-shape"></div>
+
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <div data-hero-el class="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/10 px-4 py-1.5 text-xs font-medium text-slate-200 backdrop-blur-sm">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-accent"></i>
+        Jammu & Kashmir's Premier Commercial Real Estate Advisory
+      </div>
+
+      <h1 data-hero-el class="mt-6 font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-white tracking-tight">
+        Connecting India's Fastest Growing Brands with <span class="text-accent">Premium Commercial Spaces.</span>
+      </h1>
+
+      <p data-hero-el class="mt-6 max-w-xl text-lg text-slate-300 leading-relaxed">
+        Axis Estate helps brands discover high-potential commercial properties for retail expansion across Jammu & Kashmir.
+      </p>
+
+      <div data-hero-el class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="/properties" class="btn-accent">Find Property <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        <a href="/contact" class="btn-outline-light">Schedule Consultation</a>
+      </div>
+    </div>
+
+    <div data-hero-el class="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6 border-t border-white/10 pt-10">
+      <div>
+        <p class="font-heading text-3xl sm:text-4xl font-extrabold text-white"><span data-counter="<%= stats.commercialSpaces %>">0</span>+</p>
+        <p class="mt-1 text-sm text-slate-400">Commercial Spaces</p>
+      </div>
+      <div>
+        <p class="font-heading text-3xl sm:text-4xl font-extrabold text-white"><span data-counter="<%= stats.businessCategories %>">0</span>+</p>
+        <p class="mt-1 text-sm text-slate-400">Business Categories</p>
+      </div>
+      <div>
+        <p class="font-heading text-3xl sm:text-4xl font-extrabold text-white">J&K</p>
+        <p class="mt-1 text-sm text-slate-400">Market Specialists</p>
+      </div>
+      <div>
+        <p class="font-heading text-3xl sm:text-4xl font-extrabold text-white"><span data-counter="<%= stats.yearsExperience %>">0</span>+</p>
+        <p class="mt-1 text-sm text-slate-400">Years Trusted by Owners</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<section class="border-b border-slate-100 bg-white py-6 overflow-hidden">
+  <div class="marquee">
+    <div class="marquee-track">
+      <% ['Restaurants','Fashion Retail','Healthcare','Banks & NBFCs','Fitness Chains','Supermarkets','Quick Commerce','Pharmacy','Automobile','D2C Brands','Franchise Brands','Corporate Offices','Jewellery','Electronics'].concat(['Restaurants','Fashion Retail','Healthcare','Banks & NBFCs','Fitness Chains','Supermarkets','Quick Commerce','Pharmacy','Automobile','D2C Brands','Franchise Brands','Corporate Offices','Jewellery','Electronics']).forEach(function(cat){ %>
+      <span class="marquee-item"><%= cat %></span>
+      <span class="marquee-dot">&bull;</span>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Properties -->
+<section class="py-24 bg-slate-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+      <div class="max-w-xl">
+        <p class="eyebrow">Featured Listings</p>
+        <h2 class="section-title">Premium Commercial Properties</h2>
+        <p class="mt-3 text-slate-600">Verified retail, office, warehouse and investment properties across Jammu's most active commercial corridors.</p>
+      </div>
+      <a href="/properties" class="btn-secondary">View All Properties <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% featuredProperties.forEach(function(p){ %>
+      <%- include('partials/property-card', { p }) %>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto text-center" data-reveal>
+      <p class="eyebrow justify-center">What We Do</p>
+      <h2 class="section-title">End-to-End Commercial Real Estate Services</h2>
+      <p class="mt-3 text-slate-600">From site selection to lease closure, we manage every step of your commercial real estate journey.</p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% services.forEach(function(s){ %>
+      <div class="service-card" data-reveal>
+        <div class="service-icon"><i data-lucide="<%= s.icon %>" class="w-5 h-5"></i></div>
+        <h3 class="mt-4 font-heading font-bold text-lg text-slate-900"><%= s.title %></h3>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed"><%= s.shortDescription %></p>
+        <a href="/services#<%= s.id %>" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:gap-2.5 transition-all">Learn More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- Industries -->
+<section class="py-24 bg-primary relative overflow-hidden">
+  <div class="absolute inset-0 hero-grid opacity-10"></div>
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl" data-reveal>
+      <p class="eyebrow text-accent">Industries We Serve</p>
+      <h2 class="section-title text-white">Built for Brands Across 20+ Categories</h2>
+      <p class="mt-3 text-slate-300">From quick-service restaurants to national banking chains, we understand the real estate needs unique to your category.</p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+      <% industries.forEach(function(ind){ %>
+      <a href="/industries#<%= ind.id %>" class="industry-chip" data-reveal>
+        <i data-lucide="<%= ind.icon %>" class="w-5 h-5 text-accent"></i>
+        <span><%= ind.name %></span>
+      </a>
+      <% }) %>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="/industries" class="btn-outline-light">Explore All Industries <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us teaser -->
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+    <div data-reveal>
+      <p class="eyebrow">Why Axis Estate</p>
+      <h2 class="section-title">A Real Estate Partner That Understands Brand Expansion</h2>
+      <p class="mt-4 text-slate-600 leading-relaxed">We combine institutional-grade process with genuine, on-ground local expertise — verified listings, data-driven site selection and negotiation support that protects your interests at every step.</p>
+      <div class="mt-8 grid grid-cols-2 gap-5">
+        <div class="flex items-start gap-3"><i data-lucide="badge-check" class="w-5 h-5 text-secondary shrink-0 mt-0.5"></i><span class="text-sm text-slate-700">Verified Listings</span></div>
+        <div class="flex items-start gap-3"><i data-lucide="handshake" class="w-5 h-5 text-secondary shrink-0 mt-0.5"></i><span class="text-sm text-slate-700">Negotiation Support</span></div>
+        <div class="flex items-start gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-secondary shrink-0 mt-0.5"></i><span class="text-sm text-slate-700">Local Market Expertise</span></div>
+        <div class="flex items-start gap-3"><i data-lucide="line-chart" class="w-5 h-5 text-secondary shrink-0 mt-0.5"></i><span class="text-sm text-slate-700">Investment Guidance</span></div>
+      </div>
+      <a href="/why-choose-us" class="btn-primary mt-9">Why Choose Axis Estate</a>
+    </div>
+    <div class="relative" data-reveal>
+      <div class="glass-card p-8">
+        <div class="grid grid-cols-2 gap-6">
+          <div class="stat-tile"><p class="font-heading text-3xl font-extrabold text-primary"><span data-counter="<%= stats.brandsServed %>">0</span>+</p><p class="mt-1 text-xs text-slate-500">Brands Served</p></div>
+          <div class="stat-tile"><p class="font-heading text-3xl font-extrabold text-primary"><span data-counter="<%= stats.citiesCovered %>">0</span>+</p><p class="mt-1 text-xs text-slate-500">Micro-Markets Covered</p></div>
+          <div class="stat-tile"><p class="font-heading text-3xl font-extrabold text-primary"><span data-counter="<%= stats.commercialSpaces %>">0</span>+</p><p class="mt-1 text-xs text-slate-500">Spaces Transacted</p></div>
+          <div class="stat-tile"><p class="font-heading text-3xl font-extrabold text-primary"><span data-counter="<%= Math.round(stats.sqftTransacted/1000) %>">0</span>K+</p><p class="mt-1 text-xs text-slate-500">Sq.Ft. Transacted</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-24 bg-slate-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto text-center" data-reveal>
+      <p class="eyebrow justify-center">Client Voices</p>
+      <h2 class="section-title">Trusted by Brands & Property Owners</h2>
+    </div>
+
+    <div class="mt-12 swiper testimonial-swiper">
+      <div class="swiper-wrapper">
+        <% featuredTestimonials.forEach(function(t){ %>
+        <div class="swiper-slide h-auto">
+          <%- include('partials/testimonial-card', { t }) %>
+        </div>
+        <% }) %>
+      </div>
+      <div class="swiper-pagination mt-8 relative"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog -->
+<section class="py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+      <div class="max-w-xl">
+        <p class="eyebrow">Insights</p>
+        <h2 class="section-title">Commercial Real Estate Insights</h2>
+      </div>
+      <a href="/blog" class="btn-secondary">Read All Articles <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% latestBlogs.forEach(function(post){ %>
+      <%- include('partials/blog-card', { post }) %>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 bg-primary relative overflow-hidden">
+  <div class="absolute inset-0 hero-gradient"></div>
+  <div class="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center" data-reveal>
+    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white">Ready to Find Your Next Commercial Space?</h2>
+    <p class="mt-4 text-slate-300 max-w-xl mx-auto">Tell us your requirement and our advisory team will get back to you within 24 business hours with a curated shortlist.</p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+      <a href="/contact" class="btn-accent">Schedule Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      <a href="/properties" class="btn-outline-light">Browse Properties</a>
+    </div>
+  </div>
+</section>

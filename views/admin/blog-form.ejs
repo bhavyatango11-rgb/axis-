@@ -1,0 +1,71 @@
+<a href="/admin/blogs" class="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-secondary mb-6"><i data-lucide="arrow-left" class="w-4 h-4"></i>Back to Blog Posts</a>
+
+<% if (errors && errors.length) { %>
+<div class="admin-alert admin-alert-error mb-6"><i data-lucide="alert-circle" class="w-4 h-4"></i>
+  <ul class="list-disc pl-4"><% errors.forEach(function(e){ %><li><%= e.msg %></li><% }) %></ul>
+</div>
+<% } %>
+
+<form method="POST" action="<%= isEdit ? '/admin/blogs/' + blog.id + '/edit' : '/admin/blogs/new' %>" enctype="multipart/form-data" class="bg-white rounded-2xl border border-slate-100 shadow-sm p-7 space-y-6 max-w-3xl">
+  <div class="form-field">
+    <label for="title">Title</label>
+    <input type="text" id="title" name="title" value="<%= blog.title || '' %>" required />
+  </div>
+
+  <div class="grid sm:grid-cols-2 gap-5">
+    <div class="form-field">
+      <label for="category">Category</label>
+      <input type="text" id="category" name="category" value="<%= blog.category || '' %>" required />
+    </div>
+    <div class="form-field">
+      <label for="tags">Tags (comma separated)</label>
+      <input type="text" id="tags" name="tags" value="<%= Array.isArray(blog.tags) ? blog.tags.join(', ') : (blog.tags || '') %>" />
+    </div>
+    <div class="form-field">
+      <label for="author">Author</label>
+      <input type="text" id="author" name="author" value="<%= blog.author || '' %>" />
+    </div>
+    <div class="form-field">
+      <label for="authorRole">Author Role</label>
+      <input type="text" id="authorRole" name="authorRole" value="<%= blog.authorRole || '' %>" />
+    </div>
+  </div>
+
+  <div class="form-field">
+    <label for="excerpt">Excerpt</label>
+    <textarea id="excerpt" name="excerpt" rows="2" required><%= blog.excerpt || '' %></textarea>
+  </div>
+
+  <div class="form-field">
+    <label for="content">Content (separate paragraphs with a blank line)</label>
+    <textarea id="content" name="content" rows="10" required><%= blog.content || '' %></textarea>
+  </div>
+
+  <div class="grid sm:grid-cols-2 gap-5 items-end">
+    <div class="form-field">
+      <label for="image">Cover Image</label>
+      <input type="file" id="image" name="image" accept="image/*" />
+      <% if (blog.image) { %><img src="<%= blog.image %>" alt="" class="mt-2 h-20 rounded-lg object-cover" /><% } %>
+    </div>
+    <div class="flex items-center gap-2 pb-2">
+      <input type="checkbox" id="published" name="published" <%= blog.published ? 'checked' : '' %> class="h-4 w-4 rounded border-slate-300 text-secondary" />
+      <label for="published" class="text-sm text-slate-700">Published</label>
+    </div>
+  </div>
+
+  <div class="grid sm:grid-cols-2 gap-5">
+    <div class="form-field">
+      <label for="seoTitle">SEO Title</label>
+      <input type="text" id="seoTitle" name="seoTitle" value="<%= blog.seoTitle || '' %>" />
+    </div>
+    <div class="form-field">
+      <label for="seoDescription">SEO Description</label>
+      <input type="text" id="seoDescription" name="seoDescription" value="<%= blog.seoDescription || '' %>" />
+    </div>
+  </div>
+
+  <div class="flex items-center gap-3 pt-2">
+    <button type="submit" class="btn-primary"><%= isEdit ? 'Update Post' : 'Publish Post' %></button>
+    <a href="/admin/blogs" class="btn-secondary">Cancel</a>
+  </div>
+</form>

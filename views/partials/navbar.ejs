@@ -1,0 +1,81 @@
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300" data-header>
+  <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Primary">
+    <div class="flex items-center justify-between h-20">
+      <a href="/" class="flex items-center gap-2 font-heading font-extrabold text-xl tracking-tight text-slate-900" aria-label="AXIS ESTATE Home">
+        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white text-sm font-extrabold">AE</span>
+        <span>AXIS <span class="text-accent">ESTATE</span></span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-1" id="desktop-nav">
+        <a href="/" class="nav-link <%= currentPath === '/' ? 'nav-link-active' : '' %>">Home</a>
+        <a href="/about" class="nav-link <%= currentPath === '/about' ? 'nav-link-active' : '' %>">About</a>
+
+        <div class="relative group">
+          <button class="nav-link inline-flex items-center gap-1" aria-haspopup="true" aria-expanded="false">
+            Services <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-hover:rotate-180"></i>
+          </button>
+          <div class="mega-menu">
+            <div class="grid grid-cols-2 gap-1 p-4">
+              <% navServices.slice(0,8).forEach(function(s){ %>
+              <a href="/services#<%= s.id %>" class="mega-item">
+                <i data-lucide="<%= s.icon %>" class="w-4 h-4 text-secondary shrink-0"></i>
+                <span><%= s.title %></span>
+              </a>
+              <% }) %>
+            </div>
+            <a href="/services" class="mega-footer">View All Services <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <div class="relative group">
+          <button class="nav-link inline-flex items-center gap-1" aria-haspopup="true" aria-expanded="false">
+            Industries <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-hover:rotate-180"></i>
+          </button>
+          <div class="mega-menu mega-menu-wide">
+            <div class="grid grid-cols-3 gap-1 p-4">
+              <% navIndustries.slice(0,12).forEach(function(ind){ %>
+              <a href="/industries#<%= ind.id %>" class="mega-item">
+                <i data-lucide="<%= ind.icon %>" class="w-4 h-4 text-secondary shrink-0"></i>
+                <span><%= ind.name %></span>
+              </a>
+              <% }) %>
+            </div>
+            <a href="/industries" class="mega-footer">View All Industries <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <a href="/properties" class="nav-link <%= currentPath.startsWith('/properties') ? 'nav-link-active' : '' %>">Properties</a>
+        <a href="/process" class="nav-link <%= currentPath === '/process' ? 'nav-link-active' : '' %>">Process</a>
+        <a href="/blog" class="nav-link <%= currentPath.startsWith('/blog') ? 'nav-link-active' : '' %>">Blog</a>
+        <a href="/contact" class="nav-link <%= currentPath === '/contact' ? 'nav-link-active' : '' %>">Contact</a>
+      </div>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="/contact" class="btn-primary btn-sm">Schedule Consultation</a>
+      </div>
+
+      <button id="mobile-menu-toggle" class="lg:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg border border-slate-200 bg-white/80" aria-label="Toggle menu" aria-expanded="false">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden hidden fixed inset-0 top-20 z-40 bg-white overflow-y-auto">
+    <div class="px-6 py-6 space-y-1">
+      <a href="/" class="mobile-nav-link">Home</a>
+      <a href="/about" class="mobile-nav-link">About</a>
+      <a href="/services" class="mobile-nav-link">Services</a>
+      <a href="/industries" class="mobile-nav-link">Industries</a>
+      <a href="/properties" class="mobile-nav-link">Properties</a>
+      <a href="/why-choose-us" class="mobile-nav-link">Why Choose Us</a>
+      <a href="/process" class="mobile-nav-link">Process</a>
+      <a href="/testimonials" class="mobile-nav-link">Testimonials</a>
+      <a href="/faq" class="mobile-nav-link">FAQ</a>
+      <a href="/blog" class="mobile-nav-link">Blog</a>
+      <a href="/contact" class="mobile-nav-link">Contact</a>
+      <a href="/contact" class="btn-primary w-full justify-center mt-4">Schedule Consultation</a>
+    </div>
+  </div>
+</header>
+<div id="scroll-progress" class="fixed top-0 left-0 h-0.5 bg-accent z-[60]" style="width:0%"></div>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title><%= title %> | Axis Estate Admin</title>
+<meta name="robots" content="noindex, nofollow" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+<div class="min-h-screen flex">
+  <%- include('partials/sidebar') %>
+
+  <div class="flex-1 flex flex-col min-w-0 lg:pl-64">
+    <%- include('partials/topbar') %>
+
+    <main class="flex-1 p-4 sm:p-6 lg:p-8">
+      <div id="admin-flash" class="space-y-3 mb-6">
+        <% (req.flash('success')||[]).forEach(function(msg){ %>
+        <div class="admin-alert admin-alert-success"><i data-lucide="check-circle-2" class="w-4 h-4"></i><%= msg %></div>
+        <% }) %>
+        <% (req.flash('error')||[]).forEach(function(msg){ %>
+        <div class="admin-alert admin-alert-error"><i data-lucide="alert-circle" class="w-4 h-4"></i><%= msg %></div>
+        <% }) %>
+      </div>
+
+      <%- body %>
+    </main>
+  </div>
+</div>
+
+<script src="/vendor/gsap/gsap.min.js"></script>
+<script src="/vendor/lucide/lucide.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

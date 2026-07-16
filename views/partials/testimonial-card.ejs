@@ -1,0 +1,15 @@
+<div class="testimonial-card">
+  <div class="flex items-center gap-1 text-accent">
+    <% for(let i=0;i<5;i++){ %>
+    <i data-lucide="star" class="w-4 h-4 <%= i < t.rating ? 'fill-current' : 'text-slate-200' %>"></i>
+    <% } %>
+  </div>
+  <p class="mt-4 text-slate-700 leading-relaxed">&ldquo;<%= t.quote %>&rdquo;</p>
+  <div class="mt-6 flex items-center gap-3">
+    <img src="<%= t.image %>" alt="<%= t.name %>" loading="lazy" class="h-11 w-11 rounded-full object-cover bg-slate-100" />
+    <div>
+      <p class="font-semibold text-slate-900 text-sm"><%= t.name %></p>
+      <p class="text-xs text-slate-500"><%= t.designation %><%= t.company ? ', ' + t.company : '' %></p>
+    </div>
+  </div>
+</div>

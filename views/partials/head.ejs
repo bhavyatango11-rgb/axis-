@@ -1,0 +1,46 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title><%= meta.title %></title>
+<meta name="description" content="<%= meta.description %>" />
+<% if (meta.keywords) { %><meta name="keywords" content="<%= meta.keywords %>" /><% } %>
+<meta name="author" content="AXIS ESTATE" />
+<% if (meta.noindex) { %>
+<meta name="robots" content="noindex, nofollow" />
+<% } else { %>
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<% } %>
+<link rel="canonical" href="<%= meta.canonical %>" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="<%= meta.type || 'website' %>" />
+<meta property="og:title" content="<%= meta.title %>" />
+<meta property="og:description" content="<%= meta.description %>" />
+<meta property="og:url" content="<%= meta.canonical %>" />
+<meta property="og:image" content="<%= meta.image %>" />
+<meta property="og:site_name" content="<%= meta.siteName %>" />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="<%= meta.title %>" />
+<meta name="twitter:description" content="<%= meta.description %>" />
+<meta name="twitter:image" content="<%= meta.image %>" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+
+<!-- Structured Data -->
+<% if (meta.structuredData) { %>
+<script type="application/ld+json"><%- JSON.stringify(meta.structuredData) %></script>
+<% } %>
+<% if (meta.breadcrumbs) { %>
+<script type="application/ld+json"><%- JSON.stringify(meta.breadcrumbs) %></script>
+<% } %>
+
+<!-- Preconnect & Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/style.css" />
+<link rel="stylesheet" href="/vendor/swiper/swiper-bundle.min.css" />

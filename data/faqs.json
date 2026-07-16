@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "What areas of Jammu & Kashmir does AXIS ESTATE cover?",
+    "answer": "We actively cover Jammu city and its key commercial corridors (Residency Road, Gandhi Nagar, Trikuta Nagar, Channi Himmat, Bari Brahmana and NH-44), with an expanding advisory footprint across other towns in the Jammu region. For brands evaluating multi-city rollouts, we also coordinate with a vetted network of local partners across the wider Jammu & Kashmir market.",
+    "category": "General",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "question": "What types of commercial properties can I find through AXIS ESTATE?",
+    "answer": "We handle retail showrooms, F&B units, corporate office floors, bank-ready spaces, warehouses and logistics facilities, automobile showrooms, and investment-grade commercial buildings — spanning both lease and sale transactions.",
+    "category": "General",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "question": "Is there a fee for brands to use AXIS ESTATE's site selection service?",
+    "answer": "Our site selection and requirement analysis consultation is complimentary for brands. Our advisory fee is structured as a success-based commission, payable upon lease signing or sale closure, in line with standard commercial real estate industry practice.",
+    "category": "Pricing",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "question": "How long does the typical site selection process take?",
+    "answer": "For most retail and F&B mandates, we deliver an initial shortlist within 2-3 weeks of requirement finalization. Full process timelines — from discovery through lease closure — typically range from 6-10 weeks depending on documentation and negotiation complexity.",
+    "category": "Process",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "question": "Do you help with lease negotiation and legal documentation?",
+    "answer": "Yes. Our lease negotiation team reviews every commercial term — rent, escalation, lock-in, CAM charges and exit clauses — and coordinates documentation through to registration, so brands aren't negotiating tier-2 market leases without local expertise.",
+    "category": "Process",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "question": "Can AXIS ESTATE help property owners find tenants for vacant commercial space?",
+    "answer": "Yes. We actively market vacant commercial properties to our network of national and regional brand clients, handle tenant vetting, and support owners through negotiation and documentation to secure a reliable, creditworthy tenant.",
+    "category": "Property Owners",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "question": "Do you work with investors looking to acquire commercial real estate?",
+    "answer": "Yes, our investment advisory practice supports institutional and HNI investors with acquisition sourcing, rental yield analysis, tenant risk assessment and title diligence coordination for commercial assets across Jammu & Kashmir.",
+    "category": "Investment",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "question": "What industries does AXIS ESTATE specialize in?",
+    "answer": "We work extensively with D2C brands, restaurant and cafe chains, fashion and luxury retail, electronics, automobile dealerships, healthcare and pharmacy chains, banks, fitness brands, supermarkets, quick-commerce operators, and franchise businesses across categories.",
+    "category": "General",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "question": "How do I schedule a site visit for a listed property?",
+    "answer": "You can request a site visit directly from any property listing page, or contact our team via the enquiry form, email or phone. We typically coordinate site visits within 48 hours of a request.",
+    "category": "Process",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "question": "Are your property listings verified?",
+    "answer": "Yes. Every listing on our platform undergoes ownership and documentation verification before publication, so brands and investors can shortlist with confidence.",
+    "category": "General",
+    "order": 10
+  }
+]

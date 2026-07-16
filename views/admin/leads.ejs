@@ -1,0 +1,45 @@
+<div class="flex items-center justify-between mb-6">
+  <p class="text-sm text-slate-500"><%= leads.length %> lead<%= leads.length === 1 ? '' : 's' %></p>
+</div>
+
+<div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+  <div class="overflow-x-auto">
+    <table class="admin-table">
+      <thead>
+        <tr><th>Name</th><th>Contact</th><th>Requirement</th><th>Property Type</th><th>Status</th><th>Received</th><th class="text-right">Actions</th></tr>
+      </thead>
+      <tbody>
+        <% if (!leads.length) { %>
+        <tr><td colspan="7" class="text-center text-slate-400 py-10">No leads yet.</td></tr>
+        <% } %>
+        <% leads.forEach(function(l){ %>
+        <tr>
+          <td class="font-medium text-slate-800"><%= l.name %><% if (l.company) { %><span class="block text-xs text-slate-400"><%= l.company %></span><% } %></td>
+          <td><a href="mailto:<%= l.email %>" class="hover:text-secondary"><%= l.email %></a><span class="block text-xs text-slate-400"><%= l.phone %></span></td>
+          <td class="max-w-xs">
+            <p class="truncate"><%= l.requirement || l.message %></p>
+            <% if (l.preferredLocation) { %><p class="text-xs text-slate-400 mt-0.5">Location: <%= l.preferredLocation %></p><% } %>
+            <% if (l.budget) { %><p class="text-xs text-slate-400">Budget: <%= l.budget %></p><% } %>
+          </td>
+          <td><%= l.propertyType || '-' %></td>
+          <td>
+            <form action="/admin/leads/<%= l.id %>/status" method="POST" class="inline">
+              <select name="status" onchange="this.form.submit()" class="lead-status-select lead-status-<%= l.status.toLowerCase().replace(/\s+/g,'-') %>">
+                <% ['New','Contacted','Site Visit','Negotiation','Closed','Lost'].forEach(function(s){ %>
+                <option value="<%= s %>" <%= l.status === s ? 'selected' : '' %>><%= s %></option>
+                <% }) %>
+              </select>
+            </form>
+          </td>
+          <td class="text-xs text-slate-400 whitespace-nowrap"><%= new Date(l.createdAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) %></td>
+          <td class="text-right">
+            <form action="/admin/leads/<%= l.id %>/delete" method="POST" class="inline" data-confirm="Delete this lead?">
+              <button type="submit" class="admin-icon-btn admin-icon-btn-danger" aria-label="Delete"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </form>
+          </td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>

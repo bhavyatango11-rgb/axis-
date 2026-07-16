@@ -1,0 +1,31 @@
+<section class="min-h-screen flex items-center justify-center px-4 relative overflow-hidden">
+  <div class="absolute inset-0 hero-gradient"></div>
+  <div class="absolute inset-0 hero-grid opacity-20"></div>
+  <div class="relative w-full max-w-md">
+    <div class="text-center mb-8">
+      <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent text-primary font-heading font-extrabold text-lg">AE</span>
+      <h1 class="mt-4 font-heading text-2xl font-extrabold text-white">Admin Sign In</h1>
+      <p class="mt-1 text-sm text-slate-400">Axis Estate content management</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-xl p-8">
+      <% (error || []).forEach(function(msg){ %>
+      <div class="admin-alert admin-alert-error mb-5"><i data-lucide="alert-circle" class="w-4 h-4"></i><%= msg %></div>
+      <% }) %>
+
+      <form method="POST" action="/admin/login" class="space-y-5">
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autofocus />
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="btn-primary w-full justify-center">Sign In</button>
+      </form>
+    </div>
+
+    <p class="mt-6 text-center text-sm text-slate-400"><a href="/" class="hover:text-white">&larr; Back to Website</a></p>
+  </div>
+</section>

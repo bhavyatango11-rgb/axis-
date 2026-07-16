@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="a808663739" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="hsl(59, 55%, 28%)"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#a808663739)"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="100" y="116" font-family="Manrope, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff" text-anchor="middle">AE</text>
+</svg>
